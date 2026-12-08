@@ -3,7 +3,7 @@
 **Mohammadhossein Sabzalian**
 B.Sc. in Electrical Engineering (Digital Systems), Sharif University of Technology, Tehran. Expected graduation: August 2027.
 
-This repository contains my academic curricula vitae for graduate admission (M.Sc.), scholarship and research or teaching assistantship applications, together with a copy of my academic transcript. Last updated: September 2026.
+This repository contains my academic curricula vitae for graduate admission (M.Sc.), scholarship and research or teaching assistantship applications, together with a copy of my academic transcript. Last updated: December 2026.
 
 Contact: [mohammad.sabzalian83@sharif.edu](mailto:mohammad.sabzalian83@sharif.edu) · GitHub: [MaximumAsp66915](https://github.com/MaximumAsp66915)
 
@@ -47,6 +47,8 @@ Every regional folder contains a single file, `Mohammadhossein_Sabzalian_CV.pdf`
 
 - **Electrical Engineering.** Digital system design (RTL, FPGA and ASIC flows), embedded real-time systems and hardware acceleration of machine learning. Intended for programmes and laboratories in electrical and computer engineering.
 - **Computer Science.** Data platforms and recommender systems, software engineering and developer automation, embedded and real-time software, and machine learning systems. Intended for programmes in computer science, software engineering and data science.
+
+Both profiles include my ongoing B.Sc. project, *A Comparative Study of Text Watermarking Methods for Large Language Model Outputs* (supervisor: Dr. Arash Amini).
 
 ## Regional formats
 
